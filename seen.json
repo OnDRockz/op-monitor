@@ -340,8 +340,7 @@
    "16183915053438",
    "15852435407230",
    "15411789103486",
-   "15799222501758",
-   "16165782487422"
+   "15799222501758"
   ],
   "Yonko TCG": [
    "10961561190728",
@@ -1205,10 +1204,10 @@
    "7616837189768"
   ],
   "PokeAlp (CH)": [
-   "16397599539531",
-   "16397598916939",
-   "16397598130507",
    "16397594001739",
+   "16397598130507",
+   "16397598916939",
+   "16397599539531",
    "16126498537803",
    "16314807845195",
    "16260071752011",
@@ -1567,7 +1566,9 @@
    "https://cardcosmos.de/blogs/news/riftbound-set-7-the-reckoning-alle-infos-zum-neuen-riftbound-set"
   ],
   "New Era TCG": [],
-  "AdventureCardz": [],
+  "AdventureCardz": [
+   "https://adventurecardz.de/blogs/news/naruto-card-game-bandai-release-starter-decks-regeln"
+  ],
   "BreakTheCase": [],
   "Pikaversum (CH)": [
    "https://pikaversum.ch/blogs/news/pokemon-flowing-fists-flinke-faeuste-mega-lucario-z",
